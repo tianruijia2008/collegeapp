@@ -14,10 +14,7 @@ The machine can read the shape but not the meaning. Scanning preserves the books
 
 What I did was not what the commenters did; I just made the words right. Yet even that required understanding the sentence first. Machines will keep getting better at reading shapes, and at producing text that looks right. Whether anyone understands it will remain a human problem. I don’t know what I will do in the future, but I know what I want to make—not to give people knowledge, but to help them understand it. 
 
-  
-  
-  
-  
+           
 
 2. **No one succeeds alone, and at Harvey Mudd College, no one expects you to. In and out of the classroom, HMC students are encouraged to embrace challenges, collaborate with one another, and [ask for support](https://www.hmc.edu/student-life/) when they need it.**
 

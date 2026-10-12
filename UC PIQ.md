@@ -15,8 +15,7 @@ My plan had assumed everyone should design. The reform is still ongoing, and par
 
   
 
-**Question 3. What would you say is your greatest talent or skill? How have you developed and demonstrated that talent over time?**
-The summer after my sophomore year, Harari's claim in Sapiens that the Agricultural Revolution was “history's biggest fraud”—that farming fed more people but made each life harder—struck me. I wanted to see whether agriculture could emerge on its own, so I built a Java program to simulate it. Every behavior was a hard-coded if-else statement, and the ecosystem kept collapsing: the grass died first, then the animals, then the people. After weeks of tuning rewards, success rates, and daily consumption, I settled for a fragile balance. Building that world was the first half of my greatest skill: designing systems. The second half—knowing where a system's complexity should come from—took me over a year to learn.
+**Question 3. What would you say is your greatest talent or skill? How have you developed and demonstrated that talent over time?** The summer after my sophomore year, Harari's claim in Sapiens that the Agricultural Revolution was “history's biggest fraud”—that farming fed more people but made each life harder—struck me. I wanted to see whether agriculture could emerge on its own, so I built a Java program to simulate it. Every behavior was a hard-coded if-else statement, and the ecosystem kept collapsing: the grass died first, then the animals, then the people. After weeks of tuning rewards, success rates, and daily consumption, I settled for a fragile balance. Building that world was the first half of my greatest skill: designing systems. The second half—knowing where a system's complexity should come from—took me over a year to learn.
 
 I wanted my people to be smarter than if-else statements. I tried to learn the Q-learning algorithm, but it was beyond me then. On my cousin’s suggestion, I switched to linear optimization: first a weighted average, then lexicographic ordering. Later, I added graph theory for human relationships. Each layer made the project more complex, while the average health, population, and satiety showed no significant improvement. After months of debugging, I gave up. 
 
@@ -42,12 +41,10 @@ There was no one to talk it through with, and no one to check my calculations or
 
 I do not regret staying. But the next time I entered, I chose differently. I stopped asking who was strongest at math and asked who would stay until the end—two people I had worked with before. Working alone had taught me how to learn fast: search for the methods that might fit a problem, learn each just enough to compare them, then commit to one. We used only methods we could learn and apply together: prospect theory for a gambler's distorted probabilities, the Kelly criterion for betting, Monte Carlo to run it. This time the work was good, and we finished in the top twenty percent. 
 
-  
-  
+     
 
 
-**Question7. What have you done to make your school or your community a better place?**
-Few people read the texts I wanted, so good editions were hard to find. Instead, I read them on a platform that scans and proofreads classical Chinese books and offers them for free. In Zhuangzi, I got stuck on a dialogue between Confucius and his student, in which Confucius warns his student that he will likely be punished if he goes. Beneath it, a stranger had translated every line into modern Chinese. Others had added their own thoughts; one even explained a passage in classical Chinese. Most of them never changed their default usernames: “Guardian of Ancient Texts,” followed by a number assigned by the system.
+**Question7. What have you done to make your school or your community a better place?** Few people read the texts I wanted, so good editions were hard to find. Instead, I read them on a platform that scans and proofreads classical Chinese books and offers them for free. In Zhuangzi, I got stuck on a dialogue between Confucius and his student, in which Confucius warns his student that he will likely be punished if he goes. Beneath it, a stranger had translated every line into modern Chinese. Others had added their own thoughts; one even explained a passage in classical Chinese. Most of them never changed their default usernames: “Guardian of Ancient Texts,” followed by a number assigned by the system.
 
 Then I noticed that one of them had annotated every paragraph in nearly a third of the books on my shelf. For months I had ignored the button on the homepage labeled “Claim Proofreading Tasks,” which let users correct the machine-read text of scanned books. I clicked it that night. 
 
