@@ -17,31 +17,29 @@ tags:
 
 > [!info] Quick Facts (Fall 2027 RD)
 > - **Deadline:** January 15, 2027 (Wave 2 — 10 days after UIUC!)
-> - **Admission Structure:** **NO second-choice major** — all-or-nothing evaluation on your single primary choice. Engineering admits first-year students to **General Engineering** (GPA-based transition to a specific major in Year 2).
+> - **Admission Structure:** Virginia Tech's current First-Year FAQ says to select **one specific major or undecided option**; it does not mention a second-choice major. (Older application forms once allowed a second choice, so confirm the current Common App fields.) Engineering admits first-year students to **General Engineering**; declaring a specific engineering major in Year 2 requires meeting change-of-major GPA and course requirements, and some majors are competitive.
 > - **SAT 1490 Strategy (770M / 720RW):** Test-Optional through Fall 2028. **Definitely submit 1490**—your 770 Math is far above Virginia Tech's 75th percentile and makes your application very strong.
-> - **English Proficiency / ESL:** **CLEARED via SAT!** Virginia Tech officially allows non-native speakers to satisfy English proficiency with **SAT Evidence-Based Reading and Writing ≥ 550** (your **720 EBRW** clears this by 170 points), independently of the 4-year `"no ESL courses"` waiver path. **Action:** send your **official SAT score report** via College Board (**CEEB 5859**).
-> - **Supplemental Essays:** **Ut Prosim Profile** — **4 short answers (120 words max each; 480 words total)**. Responses **cannot be edited** after submission.
+> - **English Proficiency / ESL:** **CLEARED via SAT!** Virginia Tech officially allows non-native speakers to satisfy English proficiency with **SAT Evidence-Based Reading and Writing ≥ 550** (your **720 EBRW** clears this by 170 points), independently of the 4-year `"no ESL courses"` waiver path. **Action:** self-report your SAT in STARS or the Common App; official scores are due only after admission (VT CEEB **5859**).
+> - **Supplemental Essays:** **Ut Prosim Profile** — **4 short answers (120 words max each; 480 words total)**. Responses are final and may not be updated after submission.
 
 ## Recommended Major(s) — Primary Pick
 
-### College of Science — Academy of Integrated Science
-- **Computational Modeling and Data Analytics (CMDA), B.S.**
-- **Why this major is tailor-made for you:**
-  - **Built around your exact skillset:** CMDA intentionally fuses three departments—**Mathematics** (modeling, linear algebra, numerical analysis), **Statistics** (probability, stochastic modeling, machine learning), and **Computer Science** (Python, R, Java, C, MATLAB, algorithms, scalable computing)—rather than siloing them.
-  - **Customizable specializations (options):** Standard Track, **Economics**, **Physics**, **Cryptography & Cybersecurity**, **Biological Sciences**, or **Geosciences**.
-  - **Real-world Senior Capstone:** Teams solve open-ended modeling/data problems supplied by industry, government, or academic clients.
-  - **Strategic advantage:** Going through the **College of Science** avoids the crowded **General Engineering** first-choice funnel (remember VT has **no backup major**), while preserving top-tier career versatility in data science, AI/ML, software, quant/risk analytics, and modeling research.
-  - **Direct activity match:** Your **SIAM M3 Challenge (Top 20%)**, **COMAP HiMCM**, and **Hunter-Gatherer Simulation** are literally miniature versions of CMDA coursework.
+### College of Engineering
+- **General Engineering** *(undeclared Year 1 → declare specific engineering major in Year 2)*
+- **Why this is the obvious primary pick at Virginia Tech:**
+  - **Strong, realistic admit odds:** Virginia Tech's College of Engineering offered admission to roughly **56%** of first-year applicants in Fall 2025 (University DataCommons figure; not directly shown on the current admissions pages). University-wide SAT middle 50% is **1280–1450** (Math **640–730**, EBRW 640–720), and the Fall 2025 admitted Engineering average SAT is **1395**—so your **1490 (770 Math)** sits comfortably above the 75th percentile.
+  - **Built-in flexibility:** All incoming Engineering freshmen enter **General Engineering** together before declaring their exact branch in Year 2 (including **Electrical & Computer Engineering (ECE)**, **Computer Engineering**, **Mechanical Engineering (ME)**, **Industrial & Systems Engineering (ISE)**, or **Computer Science**).
+  - **Direct match to your builder profile:** Connects seamlessly with **FTC Team 3848 Shockwave**, **Science Olympiad Hovercraft**, **Custom Quadcopter**, **Newton's Law of Cooling Arduino rig**, and **Gurobi optimization / modeling**.
 
 ## Alternative / Backup Major(s)
 
-### College of Engineering
-- **General Engineering → Industrial and Systems Engineering (ISE)** *(only if preferring an ABET-accredited engineering degree)*
-- **Trade-offs:** VT's ISE program is very strong and matches linear optimization/systems well, **but** you must enter through General Engineering (competing in a tighter pool with no backup major) and meet GPA milestones in Year 2 to declare. For your goals of flexibility and future potential, **CMDA** is a cleaner, more direct choice.
+### College of Science — Academy of Data Science
+- **Computational Modeling and Data Analytics (CMDA), B.S.**
+- **When to choose this instead:** Only if you explicitly prefer a pure **Math + Statistics + CS data/modeling degree** over an ABET engineering degree. CMDA fuses those three departments with tracks in Standard, Economics, Physics, Cryptography & Cybersecurity, Biological Sciences, or Geosciences, plus a real-world senior capstone.
 
 > [!warning] Pitfalls & What to Avoid
-> - **No Backup Major at VT:** Because Virginia Tech evaluates strictly on your 1st choice, picking a hyper-impacted Engineering/CS path carries unnecessary risk compared to **CMDA**.
-> - **Official SAT Needed:** Because your 4-year US HS transcript includes ESL courses in Grade 9–Fall Grade 10, you clear VT's English requirement via **SAT EBRW 720 ≥ 550**—make sure to send an **official SAT score report (CEEB 5859)** so your checklist clears automatically.
+> - **No confirmed second-choice fallback at VT:** The current First-Year FAQ describes one selected major and does not mention a second choice; plan as a single-major review and confirm the Common App fields. **General Engineering** (~56% admit rate) is still a solid **Target** with your **1490 / 770M**.
+> - **SAT Reporting:** Because your 4-year US HS transcript includes ESL courses in Grade 9–Fall Grade 10, you clear VT's English requirement via **SAT EBRW 720 ≥ 550**. Self-report SAT in STARS or the Common App; official scores are required only after admission (CEEB 5859).
 > - **Typo Fixed:** Renamed from `Virgina Teach` in the old [[College List]] note.
 
 ## Application & Essay Strategy
@@ -50,5 +48,35 @@ tags:
   1. **Service / Helping Others:** **Shidian Guji** OCR proofreading (300+ pages of ancient manuscripts so anyone can read classical Chinese texts for free) OR **FTC Team 3848** outreach demos for visiting 6th graders and street-fair families.
   2. **Leadership / Teamwork:** Building the **structured onboarding system** (roles, tutorials, milestones) as FTC Programming Lead to grow newcomers into project owners—or choosing dependable teammates for your second **SIAM M3**.
   3. **Resilience / Challenge:** Choosing to stop rebuilding the color-sorter before Regionals in FTC ([[Common App_FINAL]]) OR your **first SIAM M3** when 4 teammates left after 5 hours and you stayed to finish alone—then changed how you built teams the next year.
-  4. **Goals:** Connecting **CMDA** directly to modeling real-world systems (testing assumptions in the messy gap between theory and reality, like your Newton's Law of Cooling rig and *Sapiens* simulation).
+  4. **Goals:** Connecting **General Engineering** (e.g., toward **ECE**, **ISE**, **ME**, or **Computer Engineering**) directly to hands-on prototyping and testing real-world systems where theory meets reality (your **FTC robot**, **Hovercraft**, **Custom Quadcopter**, and **Newton's Law of Cooling** rig). *(Or, if choosing CMDA instead, focus on modeling complex human/data systems.)*
 - **Double-check before clicking submit:** VT locks Ut Prosim answers immediately upon submission.
+
+---
+
+## School Profile
+
+> [!abstract] In one line
+> Mechanical engineering has a mechatronics track and a strong competitive-robotics culture. CMDA (Computational Modeling & Data Analytics) is almost a degree version of math-modeling competitions. ✍️
+
+*Data from College Scorecard and US News 2026, gathered August 2026. Earnings are whole-school, not by major — see [[School Comparison]].*
+
+| | |
+|---|--:|
+| US News 2026 | #47 National ⚠️ |
+| Admit rate | 54.8% ✅ (but admission is by major) |
+| Median SAT | 1364 ✅ |
+| Undergraduates | 30,923 ✅ |
+| 6-year graduation rate | 86.2% ✅ |
+| Median earnings, 6 yrs | $67,377 ✅ |
+| Median earnings, 10 yrs | $81,698 ✅ |
+| Median debt | $21,500 ✅ |
+| College of Engineering | Top 20 nationally ⚠️ |
+
+### Campus ✍️
+
+Blacksburg, a college town in the Blue Ridge Mountains. Four distinct seasons, milder than the Midwest. The warmest big school on my list: "Ut Prosim" (That I May Serve) is taken seriously, strong campus community, good maker and robotics culture.
+
+- **Safety:** 🟢 Tier 1 (small town) → [[Campus Safety]]
+- **Aid:** FAFSA + General Scholarship Application due Jan 22 → [[Financial Aid]]
+
+More: [[School Comparison]] · [[Campus Safety]] · [[Financial Aid]]

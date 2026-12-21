@@ -20,7 +20,7 @@ tags:
 > - **Admission Structure:** Indicate an intended academic division/major on the application, **but admitted students can freely switch across ALL schools and majors** (Engineering, Natural Sciences, Social Sciences, Humanities — only Architecture and Music are restricted).
 > - **SAT 1490 Strategy (770M / 720RW):** Test-Optional, **but Rice formally recommends submitting scores** (superscores SAT; note: once you opt in to submit, you cannot reverse that choice). **Submit 1490 (770M)**—it validates your quantitative readiness where Grauer offers no APs.
 > - **English Proficiency / ESL:** **Waived automatically** with **at least 2 years** of full-time study in an English-language curriculum (your 4 years at Grauer exceed this easily).
-> - **Financial Aid Context:** Need-aware for international applicants — being **Full-Pay** helps. *(Grauer has prior acceptances to Rice.)*
+> - **Financial Aid Context:** Need-aware for international applicants — being **Full-Pay** is relevant to that context, though Rice publishes no quantified admission advantage. *(Grauer has prior acceptances to Rice.)*
 > - **Supplemental Essays:**
 >   1. **Academic Interests:** 150 words
 >   2. **Why Rice:** 150 words
@@ -29,15 +29,14 @@ tags:
 
 ## Recommended Major(s) — Primary Pick
 
-### George R. Brown School of Engineering & Computing — CMOR Department
-*(Computational Applied Mathematics and Operations Research)*
-- **Operations Research (OPRE), B.A. or B.S.** *(Best Match!)*
-  - **OR** **Computational and Applied Mathematics (CAAM), B.A.**
-- **Exact distinction between the two CMOR majors:**
-  - **Operations Research (OPRE):** Focuses on **mathematical modeling of complex societal, economic, and decision systems**—optimization, resource allocation, logistics, and human/system trade-offs. Direct 1-to-1 match with your **Gurobi lexicographic linear optimization** in the **Hunter-Gatherer Simulation** and your **SIAM M3** prospect theory/Kelly criterion modeling!
-    - *B.A.* targets immediate industry/applied flexibility; *B.S.* targets deeper quantitative/Ph.D. tracks.
-  - **Computational and Applied Mathematics (CAAM, B.A.):** Focuses more on **physical/natural systems** (differential equations, scientific computing, numerical analysis, linear algebra). Great if you want to lean toward physics/scientific simulation.
-- **Unmatched internal freedom:** Even if you apply under CMOR, Rice lets you freely add or switch to **Computer Science**, **Statistics**, **Cognitive Sciences**, or any Engineering major after enrolling.
+### George R. Brown School of Engineering & Computing *(Zero-Barrier Switching!)*
+Because admitted students can **freely switch across all schools and majors** at Rice (only Architecture and Music are restricted), applying directly to Engineering carries **zero lock-in downside**:
+
+- **CMOR — Operations Research (OPRE), B.A. or B.S.** *(or **Computational and Applied Mathematics (CAAM), B.A.**)*
+  - **Operations Research (OPRE):** Models complex **societal, economic, and decision systems** (optimization, resource allocation, logistics)—direct 1-to-1 match with your **Gurobi lexicographic linear optimization** and **SIAM M3** modeling. *(B.A. = applied flexibility; B.S. = deeper quantitative/Ph.D. track.)*
+  - **CAAM (B.A.):** Focuses on **physical/natural systems** (PDEs, scientific computing, numerical analysis).
+- **Mechanical Engineering, B.S.** or **Electrical & Computer Engineering, B.S.**
+  - Equally valid if you want to lead with **FTC Team 3848**, **Science Olympiad Hovercraft**, **Custom Quadcopter**, and **Newton's Law of Cooling rig**.
 
 ## Alternative / Backup Major(s)
 
@@ -49,7 +48,7 @@ tags:
 
 > [!warning] Pitfalls & What to Avoid
 > - **No standalone Data Science primary major:** At Rice, **Data Science (DSCI)** is woven across **CMOR**, **Computer Science**, and **Statistics** coursework/minors rather than existing as a siloed undergraduate major.
-> - **Selectivity & Essay Load:** RD admit rate is very low (**~7%–8%**), and the **500-word Community Essay + 2 × 150 + Rice Box** takes real time in Wave 1—prioritize only after confirming your core Wave 1 schools ([[Cornell]], [[UIUC]], [[CMU]] or [[Tufts]] / [[Lafayette College]]).
+> - **Selectivity & Essay Load:** RD admit rate is very low (official Class of 2030: **8%**), and the **500-word Community Essay + 2 × 150 + Rice Box** takes real time in Wave 1—prioritize only after confirming your core Wave 1 schools ([[Cornell]], [[UIUC]], [[CMU]] or [[Tufts]]). [[Lafayette College]] is due January 15 and no longer competes for Wave 1 time.
 
 ## Application & Essay Strategy
 
@@ -57,3 +56,30 @@ tags:
 - **Short Answer 2 — Why Rice (150 words):** Mention **CMOR's split between OPRE and CAAM**, the ability to take **DSCI** coursework across departments with zero major-switching barriers, and the **Residential College System** (living and learning alongside peers outside your major).
 - **Community Essay (500 words):** Richly draw from **Shidian Guji** + reading *Zhuangzi* alongside anonymous strangers' notes ([[Olin Supplemental]]) OR cooking dinners / building the onboarding system in **FTC Team 3848** so newcomers feel ownership.
 - **The Rice Box (2D Image):** A clean, memorable photo or visual—e.g., your **Hunter-Gatherer Simulation grid**, your **Newton's Law of Cooling thermal box**, or an annotated *Zhuangzi* page beside your Python/Java notes.
+
+---
+
+## School Profile
+
+> [!abstract] In one line
+> A small research university (~4,500 undergrads) on an enclosed 300-acre campus. Mechanical engineering is a popular major, and there's a separate Statistics department. One of the safer city campuses, but the admit rate is in Swarthmore's range. ✍️
+
+*Data from College Scorecard and US News 2026, gathered August 2026. Earnings are whole-school, not by major — see [[School Comparison]].*
+
+| | |
+|---|--:|
+| Admit rate | 7.8% (2,852 / 36,777, Class of 2029) ⚠️ third-party |
+| ED1 admit rate | 13.2% (incl. QuestBridge) ⚠️ |
+| ED2 admit rate | 6% ⚠️ |
+| Admitted SAT range | 1510–1560 ⚠️ |
+| Undergraduates | ~4,500 ⚠️ |
+| Earnings | not yet collected |
+
+### Campus ✍️
+
+Houston's Museum District, next to the Texas Medical Center. A **300-acre tree-lined, enclosed campus** with a clear boundary from the city — the structural reason it's safer than most city campuses. Residential college system: you're assigned a college on arrival, giving a stable social structure. Nearly all data here is ⚠️; verify on the official site before deciding.
+
+- **Safety:** 🟠 Tier 3 (enclosed city campus) → [[Campus Safety]]
+- **Aid:** Not yet researched → [[Financial Aid]]
+
+More: [[School Comparison]] · [[Campus Safety]] · [[Financial Aid]]

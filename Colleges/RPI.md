@@ -18,35 +18,54 @@ tags:
 > [!info] Quick Facts (Fall 2027 RD)
 > - **Deadline:** January 15, 2027 (Wave 2)
 > - **Admission Structure:** Standard STEM university admission (applied by intended major, flexible internal options once enrolled).
-> - **SAT 1490 Strategy (770M / 720RW):** Test-Optional through Fall 2030 (superscores SAT). **Definitely submit 1490**—it sits comfortably above RPI's median (~1430), and your 770 Math is very competitive for both admission and merit consideration.
-> - **English Proficiency / ESL:** Check portal waiver status after submission; 4 years US HS + SAT 720 EBRW provides strong evidence.
-> - **Supplemental Essays:** **2 essays:**
->   1. **Why RPI:** 250 words max
->   2. **Activity Elaboration:** 300 words max
+> - **SAT 1490 Strategy (770M / 720RW):** Test-Optional for **Fall 2027 applicants only** (RPI will re-evaluate afterward); superscores SAT and uses the highest single ACT composite. **Definitely submit 1490**—your score is comfortably above RPI's reported middle 50% (SAT ERW 640–730; Math 680–770; combined roughly 1320–1500), and your 770 Math is very competitive.
+> - **English Proficiency / ESL:** RPI exempts applicants with **SAT EBRW 640+**, or applicants who completed **3+ years of secondary education in the U.S.** via the exemption form in the application status portal. With 4 years at Grauer and 720 EBRW, you qualify; submit the portal form after applying. Email requests are not accepted.
+> - **Supplemental Essays:** **None for standard programs.** RPI's general Common App personal statement satisfies its essay requirement for Engineering, ITWS, Cognitive Science, and Mathematics. Only special programs such as the Accelerated Physician-Scientist (B.S./M.D.) Program and Architecture require a program-specific essay.
 
 ## Recommended Major(s) — Primary Pick
 
-### Lally School of Management / Interdisciplinary Computing
-- **Information Technology and Web Science (ITWS), B.S.**
-- **Why this major:**
-  - **STEM-designated flagship interdisciplinary degree:** Widely considered one of RPI's strongest and most flexible majors, with exceptional placement outcomes.
-  - **Core + Custom Concentration:** Combines a rigorous computing/web/software core with a chosen focus track such as **Data Science**, **AI / Machine Learning**, **Cybersecurity**, or **Management Information Systems**.
-  - **Human + Tech lens:** Built around how software and information systems interact with organizations and users—matching your **SM-2 Math Review App** and human-in-the-loop AI interests ([[Olin Supplemental]]).
+### School of Engineering
+- **Computer and Systems Engineering (CSYS), B.S.** *(or **Industrial and Management Engineering (IME), B.S.** / **Mechanical Engineering, B.S.** / **Electrical Engineering, B.S.**)*
+- **Why apply directly to Engineering here:**
+  - Your **1490 (770 Math)** sits comfortably above RPI's reported middle 50% range, so there is **no admissions need to shy away from Engineering** at RPI.
+  - **CSYS** blends hardware/software systems (matching **FTC**, **Custom Quadcopter**, and **IMU code**).
+  - **IME** centers on optimization, systems modeling, and analytics—and **administers RPI's Data Science and Engineering (DSCE) Minor**.
 
-## Alternative / Backup Major(s)
+## Alternative / Backup Major(s) *(Flexible Interdisciplinary Options)*
 
-- **Cognitive Science, B.S. (School of Humanities, Arts, and Social Sciences):** RPI's CogSci program is unusually technical—it blends **AI, Computer Science, Philosophy, Linguistics, and Psychology**, and is a very popular **dual major with CS**.
-- **Industrial and Management Engineering (IME), B.S.:** Ideal if you want an engineering degree centered on optimization, systems modeling, and analytics. IME also administers RPI's **Data Science and Engineering (DSCE) Minor**.
-- **Mathematics, B.S.:** Straightforward quantitative core if you want maximum freedom to pivot into applied math, modeling, or CS electives.
+- **Information Technology and Web Science (ITWS), B.S. (Lally School):** STEM-designated interdisciplinary degree combining a computing/web core with a customizable focus track (e.g., **Data Science**, **AI/Intelligent Systems**, **Information Security**, or **Management Information Systems**).
+- **Cognitive Science, B.S. (School of HASS):** Unusually technical CogSci blending **AI, CS, Philosophy, Linguistics, and Psychology**; very popular as a dual major with CS.
+- **Mathematics, B.S.:** Flexible quantitative core with easy electives across CS, modeling, or engineering.
 
 > [!warning] Pitfalls & What to Avoid
 > - **Data Science is NOT a standalone primary major at RPI:** It is offered as a **Minor** (Data Science and Engineering Minor, managed by Industrial & Systems Engineering) or as a focus track inside **ITWS** / **CS** (*AI, Machine Learning & Data*). Do not plan your application around applying directly to a standalone "Data Science B.S."
 > - **Typo Fixed:** Corrected from `PRI` to `RPI` in [[College List]].
 
-## Application & Essay Strategy
+## Application Notes
 
-- **Essay 1 — Why RPI (250 words max):** Focus specifically on **ITWS** (its customizable Data Science / AI track) or **Cognitive Science + CS dual major**—highlight how RPI pairs hard technical depth with human-facing systems design rather than narrow siloed coursework. Reference the **Data Science & Engineering Minor** or RPI's interdisciplinary project/research culture.
-- **Essay 2 — Activity Elaboration (300 words max):** Great place to spotlight an engineering/building activity *not* dominating your Common App main essay—e.g.:
-  - **Custom Quadcopter** (Fusion 360 topology optimization, custom PCB Arduino shield, quaternion IMU integration), OR
-  - **Newton's Law of Cooling Automated Rig** (thermal-circuit modeling dropping error from 0.9°C to 0.02°C + Arduino automation, reusable from [[Olin Supplemental]]!).
+- **No RPI-specific essays for your target programs:** RPI's general Common App personal statement satisfies its essay requirement. There is no separate "Why RPI" 250-word prompt or "Activity Elaboration" 300-word prompt for CSYS, IME, ME, EE, ITWS, Cognitive Science, or Mathematics.
+- **Use the Common App personal statement and activities/resume:** Spotlight the **Custom Quadcopter** (Fusion 360 topology optimization, custom PCB Arduino shield, quaternion IMU integration) and **Newton's Law of Cooling Automated Rig** (thermal-circuit modeling + Arduino automation) in the main essay, activities list, or the optional resume RPI allows in the application or portal.
+- **English waiver form:** After submitting, complete the exemption form in the RPI application status portal; do not rely on an email request.
 - **Overall Role in List:** Strong **Target / High-Safety** STEM anchor with a relaxed **January 15** deadline.
+
+---
+
+## School Profile
+
+*Data from College Scorecard and US News 2026, gathered August 2026. Earnings are whole-school, not by major — see [[School Comparison]].*
+
+| | |
+|---|--:|
+| US News 2026 | #64 National ✅ |
+| Admit rate | 63.5% ✅ |
+| Median SAT | 1456 ✅ |
+| Undergraduates | 5,714 ✅ |
+| 6-year graduation rate | 83.6% ✅ |
+| Median earnings, 6 yrs | $83,054 ✅ |
+| Median earnings, 10 yrs | $102,051 ✅ |
+| Median debt | $23,750 ✅ |
+
+- **Safety:** Not yet rated (Troy, NY) → [[Campus Safety]]
+- **Aid:** Not yet researched → [[Financial Aid]]
+
+More: [[School Comparison]] · [[Campus Safety]] · [[Financial Aid]]

@@ -22,21 +22,20 @@ tags:
 Read through each linked note, mark down questions or disagreements on the suggested majors, and lock **Wave 1** first.
 
 ### Wave 1 Core (Read & lock majors first)
-- [ ] Read [[Cornell]] *(Due Jan 2)* — debate **A&S** (*Information Science* / *Statistical Science*) vs. **CALS** vs. **Engineering** (*ORIE* / *ISST*)
-- [ ] Read [[UIUC]] *(Due Jan 5)* — debate **1st Choice** (*iSchool: Info Sciences + Data Science* vs. *Grainger: Systems/Industrial Eng*) & **2nd Choice** (*LAS: Stats / Math / Brain & Cognitive Science*)
+- [ ] Read [[Cornell]] *(Due Jan 2)* — weigh **Engineering** (*ORIE / ISST / ME / EE*) vs. **A&S** (*Info Sci / Stat Sci*) vs. **CALS**
+- [ ] Read [[UIUC]] *(Due Jan 5)* — double-insurance combo: **1st Choice** *Grainger Engineering (Systems/Industrial/EE/ME)* + **2nd Choice** *LAS (Stats/Math/BCS) or regular iSchool Information Sciences (not Info Sci + DS)*
 
 ### Wave 1 Conditional (Data-gated by DET)
-- [ ] Read [[CMU]] *(Due Jan 4)* — keep or drop based on the **Dec 22 DET Go/No-Go Gate** below; if keeping, debate **Dietrich** (*Decision Science / Cognitive Science / Econ & Math*) vs. **MCS** (*Mathematical Sciences*)
+- [ ] Read [[CMU]] *(Due Jan 4)* — keep or drop based on the **Dec 22 DET Go/No-Go Gate** below; if keeping, weigh **CIT (College of Engineering)** vs. **Dietrich** (*Decision Sci / CogSci*) / **MCS** (*Math*)
 
 ### Wave 1 `Could Apply` (Target: pick 1–2 max to avoid burnout)
-- [ ] Read [[Lafayette College]] *(Due Jan 4 · 200w · strong Target · Engineering Studies A.B. + Data Science Minor)*
-- [ ] Read [[Tufts]] *(Due Jan 4 · ~300w · Reach · A&S Human Factors Psych / CogSci / Applied Math vs. SoE Data Science)*
-- [ ] Read [[Rice]] *(Due Jan 4 · 800w + image · High Reach · consider mainly if dropping CMU)*
-- [ ] Read [[Swarthmore]] *(Due Jan 4 · 500w · High Reach · lowest priority in Wave 1)*
+- [ ] Read [[Tufts]] *(Due Jan 4 · ~300w · Reach · weigh SoE Human Factors Eng / ME / CE / DS vs. A&S Applied Math / Human Factors Psych / CogSci)*
+- [ ] Read [[Rice]] *(Due Jan 4 · 2×150w + 500w + Box image · High Reach · Engineering CMOR / ECE / ME or CogSci — free switching; consider mainly if dropping CMU)*
+- [ ] Read [[Swarthmore]] *(Due Jan 4 · 500w · High Reach · General Engineering B.S. or CogSci / Math & Stats / CS; lowest priority in Wave 1)*
 
 ### Parked Until After Jan 5 (Wave 2 & Wave 3)
-- [ ] **Wave 2 (Jan 15):** Read [[Virginia Tech]] & [[RPI]]
-- [ ] **Wave 3 (Feb 1):** Read [[UMich]], [[WPI]], & [[Rose-Hulman]]
+- [ ] **Wave 2 (Jan 15):** Read [[Lafayette College]] *(200w · strong Target · Integrative Eng / ME / ECE B.S. or Engineering Studies A.B. + Data Science Minor)*, [[Virginia Tech]] *(General Engineering)*, & [[RPI]] *(Engineering CSYS / IME / ME / EE or ITWS; no supplemental essays)*
+- [ ] **Wave 3 (Feb 1):** Read [[UMich]] *(weigh CoE vs. LSA)*, [[WPI]] *(Engineering or DS)*, & [[Rose-Hulman]] *(Engineering Design / ME / ECE + DS&AI 2nd major)*
 
 ---
 
@@ -47,8 +46,8 @@ Draft the **longest anchor essay first**, then trim and adapt it into shorter su
 1. **[[Cornell]] *(Due Jan 2)*** — Earliest deadline; A&S 650-word essay becomes your **RD intellectual-interest master draft** (Hunter-Gatherer simulation + SIAM M3 + SM-2 / explainable AI + Shidian Guji).
 2. **[[CMU]] *(Due Jan 4, if keeping)*** **or [[Rice]] *(Due Jan 4, if swapping in)*** — CMU's 3×300w prompts adapt cleanly from [[Olin Supplemental]] and your UC PIQs (minimal blank-page drafting).
 3. **[[UIUC]] *(Due Jan 5)*** — Due right as school restarts, so finish during break; 3×150w essays are trimmed straight from your Cornell draft + M3 experience.
-4. **[[Lafayette College]] *(200w)* & [[Tufts]] *(~300w)* *(Due Jan 4)*** — Combined ~500 words; knock out cleanly once the main essays are locked.
-5. **After Jan 5:** Move to Wave 2 (`[[Virginia Tech]]`, `[[RPI]]`), then Wave 3 (`[[UMich]]`, `[[WPI]]`, `[[Rose-Hulman]]`).
+4. **[[Tufts]] *(Due Jan 4, ~300w)*** — About 300 words total; knock out once the main essays are locked.
+5. **After Jan 5:** Move to Wave 2 (`[[Lafayette College]]` 200w due Jan 15, `[[Virginia Tech]]`, `[[RPI]]`), then Wave 3 (`[[UMich]]`, `[[WPI]]`, `[[Rose-Hulman]]`).
 
 **Existing vault assets to reuse:** [[Common App_FINAL]] · [[Olin Supplemental]] · UC PIQs (in `Old/UC PIQ.md`).
 
@@ -61,8 +60,8 @@ Draft the **longest anchor essay first**, then trim and adapt it into shorter su
 | Status | Schools | Action Needed |
 | :--- | :--- | :--- |
 | **Urgent Test (Before Jan 4)** | [[CMU]] | Strict native-language rule (**DET 135+** with 135+ subscores; preferred test date by **Jan 3**). |
-| **Cleared / No Test Needed** | [[Virginia Tech]], [[Cornell]], [[UIUC]], [[UMich]], [[Rose-Hulman]], [[Rice]], [[Swarthmore]] | VT cleared by **SAT 720 EBRW ≥ 550** (send official SAT **CEEB 5859**). Cornell exempt via 4 yrs US HS (check ELP form on portal). |
-| **Manual Waiver Form (No Test)** | [[RPI]], [[Lafayette College]] | **RPI:** Submit Portal Waiver Form after applying (SAT 720 ≥ 640 + 3 yrs US HS). **Lafayette:** Email `admissions@lafayette.edu` for waiver form. |
+| **Cleared / No Test Needed** | [[Virginia Tech]], [[Cornell]], [[UIUC]], [[UMich]], [[Rose-Hulman]], [[Rice]], [[Swarthmore]] | VT cleared by **SAT 720 EBRW ≥ 550** (self-report SAT in STARS/Common App; official score after admission, CEEB 5859). Cornell exempt via 4 yrs US HS (check ELP form on portal). |
+| **Manual Waiver Form (No Test)** | [[RPI]], [[Lafayette College]] | **RPI:** Submit Portal Waiver Form after applying (SAT 720 ≥ 640 + 3 yrs US HS). **Lafayette:** past 3 years of English instruction qualifies; email `admissions@lafayette.edu` for waiver form. |
 | **Monitor / Email in Jan** | [[Tufts]], [[WPI]] | **Tufts:** Watch portal re: ESOL note. **WPI:** Due Feb 1; email `admissions@wpi.edu` for 4-yr US HS waiver first (rec. DET **125**). |
 
 ### 2-Day DET Protocol (Dec 21–22 · Hard Cap: 1.5 hr/day)
@@ -83,13 +82,13 @@ Draft the **longest anchor essay first**, then trim and adapt it into shorter su
 
 > [!example]- Copy-Paste Waiver Inquiry Email (CMU & WPI)
 > **To:** `admission@andrew.cmu.edu` (and separately `admissions@wpi.edu`)
-> **Subject:** English Proficiency Waiver Inquiry – Fall 2027 Applicant (4 Years U.S. High School)
+> **Subject:** English Proficiency Requirement Inquiry – Fall 2027 Applicant (4 Years U.S. High School)
 >
 > Dear Admissions Committee,
 >
 > I am an international student applying for Fall 2027 admission (CAID: 50014863). I am completing all four years of high school (Grades 9–12) in the United States at The Grauer School in Encinitas, California, including three consecutive years of Honors English (Grades 10–12, all A's), and I earned a **720** on the SAT Evidence-Based Reading and Writing section (1490 total).
 >
-> Could you please confirm whether my four years of U.S. high school study and 720 SAT EBRW score qualify me for an English proficiency test waiver?
+> Could you please confirm whether my four years of U.S. high school study and 720 SAT EBRW score satisfy your English proficiency requirement, or whether an individual exemption is available?
 >
 > Thank you for your time and guidance.
 >
@@ -117,21 +116,22 @@ Draft the **longest anchor essay first**, then trim and adapt it into shorter su
 
 ### Phase 3: Dec 28 – Jan 1 · Finish Remaining Wave 1
 - [ ] **Dec 28–29:** Finalize [[CMU]] *(or [[Rice]])*; **submit [[Cornell]] early**
-- [ ] **Dec 30–31:** Draft & polish [[UIUC]] (3×150w) + [[Lafayette College]] (200w) + [[Tufts]] (~300w)
+- [ ] **Dec 30–31:** Draft & polish [[UIUC]] (3×150w) + [[Tufts]] (~300w)
 - [ ] **Jan 1:** Half-day rest + final proofread of all Wave 1 applications (check Common App activities, grades, SAT **1490**)
 
 ### Phase 4: Jan 2 – Jan 4 · Early Submission & Admin Wrap-Up
 - [ ] **Jan 2:** Confirm [[Cornell]] is submitted & check portal checklist
-- [ ] **Jan 3:** **Submit Jan 4 schools 1 day early** (CMU / Tufts / Rice / Lafayette); email `admissions@lafayette.edu` to request English waiver form
-- [ ] **Jan 4:** **Submit [[UIUC]] 1 day early** (official deadline Jan 5); send **official SAT score** via College Board to **Virginia Tech (`CEEB 5859`)**
+- [ ] **Jan 3:** **Submit Jan 4 schools 1 day early** (CMU / Tufts / Rice)
+- [ ] **Jan 4:** **Submit [[UIUC]] 1 day early** (official deadline Jan 5); confirm SAT is self-reported in STARS/Common App for **Virginia Tech**
 
 ---
 
 ## Parking Lot: After Jan 5 (Do Not Touch During Break)
 
 ### Wave 2 — Due January 15
-- [ ] [[Virginia Tech]] — Ut Prosim Profile (4 × 120w max; locks on submit); confirm official SAT (`5859`) arrived
-- [ ] [[RPI]] — 2 essays (250w + 300w); submit **English Proficiency Waiver Form** in RPI Status Portal
+- [ ] [[Lafayette College]] — optional Why Lafayette essay (20–200w); email `admissions@lafayette.edu` for the English proficiency waiver form
+- [ ] [[Virginia Tech]] — Ut Prosim Profile (4 × 120w max; final on submit); confirm SAT is self-reported in STARS/Common App (CEEB 5859)
+- [ ] [[RPI]] — **no supplemental essays** (Common App personal statement satisfies RPI's essay requirement); submit **English Proficiency Waiver Form** in RPI Status Portal
 
 ### Wave 3 — Due February 1
 - [ ] [[UMich]] — 2 LSA essays (100–300w + 100–550w; highlight Complex Systems Minor)
