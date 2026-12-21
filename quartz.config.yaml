@@ -1,6 +1,6 @@
 extends: default
 configuration:
-  pageTitle: 我的大学申请
+  pageTitle: College App
   locale: zh-CN
   baseUrl: tianruijia2008.github.io/collegeapp
   analytics: null
@@ -9,11 +9,60 @@ configuration:
     - templates
     - .obsidian
     - Word-Smith
+    - quartz
     - quartz.config.yaml
-  fonts:
-    fontOrigin: selfHosted
+  theme:
+    fontOrigin: local
+    typography:
+      header: Apple LiSung
+      body: Apple LiSung
+      code: Menlo
+    # Word-Smith "One Dark / One Light" palette, as in Obsidian
+    colors:
+      lightMode:
+        light: "#fafafa"
+        lightgray: "#e5e5e6"
+        gray: "#696c77"
+        darkgray: "#383a42"
+        dark: "#383a42"
+        secondary: "#4078f2"
+        tertiary: "#4078f2"
+        highlight: "rgba(64, 120, 242, 0.10)"
+        textHighlight: "#f5e3bd"
+      darkMode:
+        light: "#282c34"
+        lightgray: "#3e4451"
+        gray: "#7f848e"
+        darkgray: "#abb2bf"
+        dark: "#abb2bf"
+        secondary: "#61afef"
+        tertiary: "#61afef"
+        highlight: "rgba(97, 175, 239, 0.12)"
+        textHighlight: "#7a5c26"
 plugins:
+  # no CDN loads (blocked or slow in China)
   - source: "@quartz-community/latex"
     enabled: false
   - source: "@quartz-community/graph"
+    enabled: false
+  # match Obsidian: no inline title, no properties, no linked mentions
+  - source: "@quartz-community/page-title"
+    enabled: false
+  - source: "@quartz-community/article-title"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/breadcrumbs"
+    enabled: false
+  - source: "@quartz-community/table-of-contents"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/footer"
+    enabled: false
+  - source: "@quartz-community/og-image"
     enabled: false

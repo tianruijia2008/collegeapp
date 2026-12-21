@@ -1,0 +1,45 @@
+@use "./variables.scss" as *;
+
+// Obsidian look: Apple LiSung (on Macs), with Song/serif fallbacks elsewhere.
+// No web fonts are downloaded, so nothing depends on blocked CDNs.
+:root:root {
+  --headerFont: "Apple LiSung", "LiSong Pro", "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+  --bodyFont: var(--headerFont);
+  --codeFont: Menlo, Consolas, monospace;
+}
+
+// Obsidian defaults: 16px text, 1.5 line height, ~700px readable line length
+body {
+  font-size: 16px;
+}
+
+.center article {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.center article p {
+  margin: 0 0 1em;
+}
+
+// Obsidian headings are not bold-heavy or colored
+article h1, article h2, article h3, article h4 {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+// Plain links like Obsidian (no tinted background)
+a.internal {
+  background-color: transparent !important;
+  padding: 0 !important;
+}
+
+// Sidebar uses the slightly darker panel shade, like Obsidian's file explorer
+@media all and not ($mobile) {
+  .left.sidebar {
+    background-color: var(--sidebarBg);
+  }
+}
+:root[saved-theme="light"] { --sidebarBg: #f0f0f1; }
+:root[saved-theme="dark"] { --sidebarBg: #2c313a; }

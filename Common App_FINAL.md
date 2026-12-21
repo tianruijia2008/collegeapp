@@ -1,3 +1,7 @@
+---
+aliases:
+  - index
+---
 The hardest problem I faced after coming to the US for high school wasn’t the English in class or the unfamiliar lunch tables, but that the final bell rang too early. Schoolwork used to fill all my days. I tried to reclaim the play I “deserved”—games, films, videos—but the aimless hours became unbearable within weeks.
 
 At my boarding school in China, the alarm rang at six, and every hour was assigned. Even on nights I couldn’t sleep until three, the alarm still rang at six and carried me into the day. I didn’t have to decide anything. It was the most peaceful time I’d ever had. Each evening we had two free hours for dinner and everything else. I carved a slice of mine for the library and found _A Short History of Chinese Philosophy_: a book about thinkers who lived 2,500 years ago, when their kingdom had broken into warring states. They searched for ways to spare people suffering, though they never agreed—some designed new orders, others turned inward. I understood only half of it, but I felt the same warmth under every answer, the warmth of people caring about people.
