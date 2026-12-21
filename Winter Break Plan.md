@@ -21,6 +21,9 @@ tags:
 
 Read through each linked note, mark down questions or disagreements on the suggested majors, and lock **Wave 1** first.
 
+> [!tip] Unsure what a major actually does?
+> Browse plain-English profiles in `Majors/`: [[Core & Interdisciplinary Engineering]] · [[Operations Research & Systems Engineering]] · [[Data Science & Computational Modeling]] · [[Applied Math & Statistics]] · [[Cognitive Science]] · [[Information Science & ITWS]] · [[Human Factors & Engineering Studies]].
+
 ### Wave 1 Core (Read & lock majors first)
 - [ ] Read [[Cornell]] *(Due Jan 2)* — weigh **Engineering** (*ORIE / ISST / ME / EE*) vs. **A&S** (*Info Sci / Stat Sci*) vs. **CALS**
 - [ ] Read [[UIUC]] *(Due Jan 5)* — double-insurance combo: **1st Choice** *Grainger Engineering (Systems/Industrial/EE/ME)* + **2nd Choice** *LAS (Stats/Math/BCS) or regular iSchool Information Sciences (not Info Sci + DS)*

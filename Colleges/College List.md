@@ -59,3 +59,12 @@ gantt
 ## Major considerations
 Previously I only applies to engineering majors except for UCSD I applied to data science and cognitive science. However, I'm now thinking to be more flexible....
 I would still only applies to STEM major though, but aim maybe for those majors that have more flexibilty and potential in the future. Engineering college is a little bit too competitive, I don't have to get that, I'm really not that ambitious....
+
+### Major Profiles (Quick Guide)
+- [[Core & Interdisciplinary Engineering]] — *Build physical/cyber-physical systems, robotics, hardware, & classic ABET engineering*
+- [[Operations Research & Systems Engineering]] — *Optimization (Gurobi), resource allocation, & modeling complex human/machine systems*
+- [[Data Science & Computational Modeling]] — *Math + Stats + Coding to simulate and predict real-world phenomena*
+- [[Applied Math & Statistics]] — *Pure quantitative versatility behind AI, modeling, finance, & research*
+- [[Cognitive Science]] — *How brains & AI learn, think, and decide (Computation / ML / HCI tracks)*
+- [[Information Science & ITWS]] — *Human-centered computing, software systems, networks, & data for real users*
+- [[Human Factors & Engineering Studies]] — *Designing technology around human cognition, usability, & sociotechnical context*
