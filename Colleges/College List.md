@@ -1,3 +1,6 @@
+> [!todo] Active Plan
+> Track daily priorities, pending major debates, DET Go/No-Go gate, and the Dec 20 – Jan 4 schedule in [[Winter Break Plan]].
+
 ## Context: 
 this note is created on Dec 20th. Part of the applications are done, including: UC schools, Harvey Mudd, Olin, and Washington University (Seattle). I was already rejected from Harvey Mudd, and now need to prepare for the regular round application which in general has a deadline on the start of Janurary.
 

@@ -19,7 +19,7 @@ tags:
 > - **Deadline:** January 15, 2027 (Wave 2 — 10 days after UIUC!)
 > - **Admission Structure:** **NO second-choice major** — all-or-nothing evaluation on your single primary choice. Engineering admits first-year students to **General Engineering** (GPA-based transition to a specific major in Year 2).
 > - **SAT 1490 Strategy (770M / 720RW):** Test-Optional through Fall 2028. **Definitely submit 1490**—your 770 Math is far above Virginia Tech's 75th percentile and makes your application very strong.
-> - **English Proficiency / ESL:** **CRITICAL — Verify Immediately!** VT's 4-year US high school waiver specifies **"no ESL courses"**. Because your transcript lists `ESL-Reading & Language Arts` in Grade 9 and Fall Grade 10, email VT admissions right away to confirm whether your waiver applies (especially with 720 SAT EBRW) or whether you must submit Duolingo English Test (DET) / TOEFL / IELTS.
+> - **English Proficiency / ESL:** **CLEARED via SAT!** Virginia Tech officially allows non-native speakers to satisfy English proficiency with **SAT Evidence-Based Reading and Writing ≥ 550** (your **720 EBRW** clears this by 170 points), independently of the 4-year `"no ESL courses"` waiver path. **Action:** send your **official SAT score report** via College Board (**CEEB 5859**).
 > - **Supplemental Essays:** **Ut Prosim Profile** — **4 short answers (120 words max each; 480 words total)**. Responses **cannot be edited** after submission.
 
 ## Recommended Major(s) — Primary Pick
@@ -41,7 +41,7 @@ tags:
 
 > [!warning] Pitfalls & What to Avoid
 > - **No Backup Major at VT:** Because Virginia Tech evaluates strictly on your 1st choice, picking a hyper-impacted Engineering/CS path carries unnecessary risk compared to **CMDA**.
-> - **ESL Waiver Trap:** Double-check the `"no ESL courses"` clause with VT admissions well before January 15 so your file is not marked incomplete.
+> - **Official SAT Needed:** Because your 4-year US HS transcript includes ESL courses in Grade 9–Fall Grade 10, you clear VT's English requirement via **SAT EBRW 720 ≥ 550**—make sure to send an **official SAT score report (CEEB 5859)** so your checklist clears automatically.
 > - **Typo Fixed:** Renamed from `Virgina Teach` in the old [[College List]] note.
 
 ## Application & Essay Strategy

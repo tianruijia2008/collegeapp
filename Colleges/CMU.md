@@ -19,7 +19,7 @@ tags:
 > - **Deadline:** January 4, 2027 (Wave 1)
 > - **Admission Structure:** Direct admission to **one** undergraduate college/program; internal cross-college transfer into SCS or ECE is extremely difficult.
 > - **SAT 1490 Strategy (770M / 720RW):** **Test-Flexible** for Dietrich, MCS, and CIT (must submit a standardized score such as SAT, ACT, or APs). **Submit SAT 1490 (770M) + AP Calculus AB (5).** (SCS is strictly SAT/ACT Test-Required.)
-> - **English Proficiency / ESL:** **CRITICAL — Action Required!** CMU strictly checks native language and traditionally requires official TOEFL / IELTS / Cambridge / Duolingo English Test (DET) scores if English is not your first language, *regardless of US high school attendance*. Contact CMU admissions immediately to verify whether 4 yrs US HS + SAT 720 EBRW waives the requirement, or take/send DET right away.
+> - **English Proficiency / ESL:** **CRITICAL — Only school requiring urgent testing before Jan 4!** CMU's Pittsburgh main campus checks **native language** strictly and expects official scores regardless of US high school attendance (the SAT 600+ waiver applies to CMU-Qatar, **not** main campus). Minimum benchmarks: **DET 135+** (with 135+ subscores), **TOEFL iBT 102+** (no MyBest), **IELTS Academic 7.5+**, or **Cambridge 191+**. Preferred testing completion date for RD is **January 3**. Email `admission@andrew.cmu.edu` to ask about an exception, and track the Dec 22 DET Go/No-Go gate in [[Winter Break Plan]].
 > - **Supplemental Essays:** **3 required essays (300 words each):**
 >   1. Area of study / Why major
 >   2. Successful college experience

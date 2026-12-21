@@ -19,7 +19,7 @@ tags:
 > - **Deadline:** February 1, 2027 (Wave 3)
 > - **Admission Structure:** Admitted to the **university as a whole** — **completely free major switching** after enrollment with zero internal transfer barriers.
 > - **SAT 1490 Strategy (770M / 720RW):** Test-Optional (superscores SAT; note WPI does **not** use test scores for merit scholarships). **Definitely submit 1490** for admissions strength—it sits far above WPI's average.
-> - **English Proficiency / ESL:** Check portal after submission; 4 years at Grauer + SAT 720 EBRW strongly supports waiver eligibility.
+> - **English Proficiency / ESL:** WPI's automatic exemption wording specifies **citizens of English-speaking countries** who attended an English-speaking high school for 4 years (does not auto-waive Chinese citizens at US HS). Recommended scores if required: **DET 125**, **TOEFL 90**, or **IELTS 7.0**. Because the deadline is **February 1**, email `admissions@wpi.edu` for individual waiver review first (see template in [[Winter Break Plan]]).
 > - **Supplemental Essays:** **0 required supplemental essays** (Common App Personal Statement only).
 
 ## Recommended Major(s) — Primary Pick
@@ -40,7 +40,7 @@ tags:
 - **Robotics Engineering, B.S.** — WPI is famous for Robotics; great option if you ever want to lean back into FTC / Quadcopter hardware + control software.
 
 > [!warning] Pitfalls & What to Avoid
-> - **No structural traps!** WPI is the most flexible, zero-friction safety on your entire list.
+> - **English Proficiency Waiver Check:** Email `admissions@wpi.edu` in January (well before Feb 1) to confirm whether 4 years at Grauer + SAT 720 EBRW waives the **DET 125 / TOEFL 90 / IELTS 7.0** recommendation. If you already take DET for [[CMU]], you can send it to WPI for free.
 > - **Merit Aid Note:** WPI does not factor SAT scores into merit scholarship decisions, so your GPA, rigor (petitioning above Grauer's 3-Honors cap), FTC Dean's List Semi-Finalist, and SIAM M3 award carry your scholarship profile.
 
 ## Application & Essay Strategy
