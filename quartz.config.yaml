@@ -1,0 +1,19 @@
+extends: default
+configuration:
+  pageTitle: 我的大学申请
+  locale: zh-CN
+  baseUrl: tianruijia2008.github.io/collegeapp
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - Word-Smith
+    - quartz.config.yaml
+  fonts:
+    fontOrigin: selfHosted
+plugins:
+  - source: "@quartz-community/latex"
+    enabled: false
+  - source: "@quartz-community/graph"
+    enabled: false
