@@ -1,0 +1,9 @@
+{
+  "id": "zh-translate",
+  "name": "Chinese Translation",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Shows a DeepSeek Chinese translation under each paragraph, bullet and heading in Live Preview without changing the note.",
+  "author": "Jerry",
+  "isDesktopOnly": false
+}

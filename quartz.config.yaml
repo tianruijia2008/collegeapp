@@ -11,6 +11,8 @@ configuration:
     - Word-Smith
     - quartz
     - quartz.config.yaml
+    - scripts
+    - .translations
   theme:
     fontOrigin: local
     typography:
