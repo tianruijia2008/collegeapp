@@ -1,7 +1,7 @@
 extends: default
 configuration:
   pageTitle: College App
-  locale: zh-CN
+  locale: en-US
   baseUrl: tianruijia2008.github.io/collegeapp
   analytics: null
   ignorePatterns:
