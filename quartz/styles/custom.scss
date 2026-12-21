@@ -43,3 +43,16 @@ a.internal {
 }
 :root[saved-theme="light"] { --sidebarBg: #f0f0f1; }
 :root[saved-theme="dark"] { --sidebarBg: #2c313a; }
+
+// No "Explorer" heading (Obsidian's file list has none)
+.explorer .desktop-explorer {
+  display: none !important;
+}
+
+// Less empty space above the text
+@media all and not ($mobile) {
+  .page > #quartz-body .center,
+  .page > #quartz-body .sidebar {
+    padding-top: 2.5rem !important;
+  }
+}
