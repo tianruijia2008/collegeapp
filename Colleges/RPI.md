@@ -13,7 +13,7 @@ tags:
   - wave-2
 ---
 
-← Back to [[College List]]
+← Back to [[00_College List]]
 
 > [!info] Quick Facts (Fall 2027 RD)
 > - **Deadline:** January 15, 2027 (Wave 2)
@@ -39,7 +39,7 @@ tags:
 
 > [!warning] Pitfalls & What to Avoid
 > - **Data Science is NOT a standalone primary major at RPI:** It is offered as a **Minor** (Data Science and Engineering Minor, managed by Industrial & Systems Engineering) or as a focus track inside **ITWS** / **CS** (*AI, Machine Learning & Data*). Do not plan your application around applying directly to a standalone "Data Science B.S."
-> - **Typo Fixed:** Corrected from `PRI` to `RPI` in [[College List]].
+> - **Typo Fixed:** Corrected from `PRI` to `RPI` in [[00_College List]].
 
 ## Application Notes
 

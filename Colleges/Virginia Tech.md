@@ -13,7 +13,7 @@ tags:
   - wave-2
 ---
 
-← Back to [[College List]]
+← Back to [[00_College List]]
 
 > [!info] Quick Facts (Fall 2027 RD)
 > - **Deadline:** January 15, 2027 (Wave 2 — 10 days after UIUC!)
@@ -40,7 +40,7 @@ tags:
 > [!warning] Pitfalls & What to Avoid
 > - **No confirmed second-choice fallback at VT:** The current First-Year FAQ describes one selected major and does not mention a second choice; plan as a single-major review and confirm the Common App fields. **General Engineering** (~56% admit rate) is still a solid **Target** with your **1490 / 770M**.
 > - **SAT Reporting:** Because your 4-year US HS transcript includes ESL courses in Grade 9–Fall Grade 10, you clear VT's English requirement via **SAT EBRW 720 ≥ 550**. Self-report SAT in STARS or the Common App; official scores are required only after admission (CEEB 5859).
-> - **Typo Fixed:** Renamed from `Virgina Teach` in the old [[College List]] note.
+> - **Typo Fixed:** Renamed from `Virgina Teach` in the old [[00_College List]] note.
 
 ## Application & Essay Strategy
 

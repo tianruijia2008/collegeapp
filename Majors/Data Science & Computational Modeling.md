@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > **Data Science & Computational Modeling** turns **messy real-world phenomena and large datasets into predictive math and code**. It sits right at the triangle of **Applied Math + Statistics + Programming**.

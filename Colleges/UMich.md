@@ -13,7 +13,7 @@ tags:
   - wave-3
 ---
 
-← Back to [[College List]]
+← Back to [[00_College List]]
 
 > [!info] Quick Facts (Fall 2027 RD)
 > - **Deadline:** February 1, 2027 (Wave 3 — most breathing room!)

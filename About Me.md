@@ -6,7 +6,7 @@ tags:
 
 # About Me — Applicant Profile
 
-Start here for who I am as an applicant. The live school list and deadlines are in [[College List]]; this week's plan is in [[Winter Break Plan]].
+Start here for who I am as an applicant. The live school list and deadlines are in [[00_College List]]; this week's plan is in [[Winter Break Plan]].
 
 ## At a Glance
 

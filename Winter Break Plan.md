@@ -7,7 +7,7 @@ tags:
   - plan
 ---
 
-← Back to [[College List]]
+← Back to [[00_College List]]
 
 > [!abstract] Core Ground Rule
 > Winter Break runs **December 20 – January 4 (15 days)**.

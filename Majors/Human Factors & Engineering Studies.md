@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > These majors design **technology around how real humans think, err, and live**. **Human Factors** focuses on usability, ergonomics, cognition, and safety in products/interfaces; **Engineering Studies** combines engineering fundamentals with social science, policy, and humanities ("sociotechnical engineering").

@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > **Applied Math & Statistics** builds the **core mathematical and statistical engine** behind AI, engineering, physics, economics, and scientific computing. It is pure quantitative versatility—never locking you into one narrow industry.

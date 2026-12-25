@@ -13,7 +13,7 @@ tags:
   - wave-1
 ---
 
-← Back to [[College List]]
+← Back to [[00_College List]]
 
 > [!info] Quick Facts (Fall 2027 RD)
 > - **Deadline:** January 4, 2027 (Wave 1)

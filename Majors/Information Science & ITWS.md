@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > **Information Science** (and RPI's **ITWS**) is the **human and systems side of computing**. While pure CS focuses heavily on compilers, hardware, and low-level theory, Information Science focuses on how **software, data, networks, and AI tools work for real people, organizations, and society**.

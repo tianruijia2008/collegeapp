@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > **Operations Research & Systems Engineering** (often called **Industrial Engineering / IOE / ORIE / ISE**) is the **math and engineering of making optimal decisions in complex systems**—allocating scarce resources, balancing competing goals, and designing workflows under uncertainty.

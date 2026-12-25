@@ -4,7 +4,7 @@ tags:
   - college-app
 ---
 
-← Back to [[College List]] · [[About Me]]
+← Back to [[00_College List]] · [[About Me]]
 
 # School Comparison
 

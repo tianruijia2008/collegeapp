@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > **Cognitive Science** studies how **intelligent systems—both human brains and AI/machines—perceive, learn, remember, reason, and make decisions.** It sits at the intersection of five fields: Computer Science/AI, Cognitive Psychology, Neuroscience, Philosophy, and Linguistics.

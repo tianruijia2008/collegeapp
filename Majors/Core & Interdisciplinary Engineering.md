@@ -8,7 +8,7 @@ tags:
   - major-profile
 ---
 
-← Back to [[College List]] · [[Winter Break Plan]]
+← Back to [[00_College List]] · [[Winter Break Plan]]
 
 > [!abstract] In Plain English
 > **Core & Interdisciplinary Engineering** is about **designing, prototyping, testing, and debugging real physical and cyber-physical systems**—from structures, heat flow, and circuits to robots, drones, and embedded control software.
